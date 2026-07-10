@@ -1,3 +1,8 @@
+> [!WARNING]
+> This repository is a frozen snapshot of aki taken before the f3 rewrite, kept as a reference for the old engine and its history.
+> It gets no updates and no fixes.
+> Active development continues at [tamnd/aki](https://github.com/tamnd/aki).
+
 # aki
 
 A modern, high-performance, low-latency database that speaks Redis on the wire and stores everything in a single file, the way SQLite does. `aki` (赤, "red" in Japanese, a nod to the colour Redis made famous) is to an in-memory key/value server what SQLite is to a client/server SQL database: you point any Redis client at it and it answers byte-for-byte like Redis, but underneath there is one `.aki` file, an optional write-ahead log sidecar, a buffer-pool pager, MVCC snapshots, and atomic crash-safe commits.
